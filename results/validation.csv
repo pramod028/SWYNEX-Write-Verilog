@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (CSV row T08: r=0 en=1 a=1 b=1)",1,1,PASS,results/simulation.log line T08
+T02,"Missing input (synthetic X1: b undriven, r=0 en=1 a=1)",x,x,PASS,results/simulation.log line X1
+T03,"Constraint violation (synthetic X3: a floating z, inputs must be 0/1)",x,x,PASS,results/simulation.log line X3

@@ -1,0 +1,22 @@
+VCD info: dumpfile results/controller.vcd opened for output.
+T01 | r=0 en=0 a=0 b=0 | expected=0 observed=0 | PASS
+T02 | r=0 en=0 a=0 b=1 | expected=0 observed=0 | PASS
+T03 | r=0 en=0 a=1 b=0 | expected=0 observed=0 | PASS
+T04 | r=0 en=0 a=1 b=1 | expected=0 observed=0 | PASS
+T05 | r=0 en=1 a=0 b=0 | expected=0 observed=0 | PASS
+T06 | r=0 en=1 a=0 b=1 | expected=0 observed=0 | PASS
+T07 | r=0 en=1 a=1 b=0 | expected=0 observed=0 | PASS
+T08 | r=0 en=1 a=1 b=1 | expected=1 observed=1 | PASS
+T09 | r=1 en=0 a=0 b=0 | expected=0 observed=0 | PASS
+T10 | r=1 en=0 a=0 b=1 | expected=0 observed=0 | PASS
+T11 | r=1 en=0 a=1 b=0 | expected=0 observed=0 | PASS
+T12 | r=1 en=0 a=1 b=1 | expected=0 observed=0 | PASS
+T13 | r=1 en=1 a=0 b=0 | expected=0 observed=0 | PASS
+T14 | r=1 en=1 a=0 b=1 | expected=0 observed=0 | PASS
+T15 | r=1 en=1 a=1 b=0 | expected=0 observed=0 | PASS
+T16 | r=1 en=1 a=1 b=1 | expected=0 observed=0 | PASS
+X1 missing input_b | r=0 en=1 a=1 b=x | expected=x observed=x | PASS
+X2 missing input_b in reset | r=1 en=1 a=1 b=x | expected=0 observed=0 | PASS
+X3 floating input_a (violation) | r=0 en=1 a=z b=1 | expected=x observed=x | PASS
+TOTAL: 19 passed, 0 failed
+tb/tb_controller.v:43: $finish called at 190 (1ns)
