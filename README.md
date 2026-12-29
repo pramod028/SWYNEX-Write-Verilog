@@ -23,6 +23,7 @@ Tools: Icarus Verilog 12.0, Yosys 0.33.
 ## Results
 19/19 checks passed: all 16 supplied rows and 3 synthetic cases (X1 to X3).
 Yosys reported 0 problems and 3 cells, with no latches or flip-flops.
+Also simulated in Vivado 2024.1 (XSim, behavioral): 19 passed, 0 failed.
 
 ## Assumptions and decisions
 - No previous task output was available, so the baseline was rebuilt from the CSV.
